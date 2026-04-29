@@ -1,0 +1,49 @@
+# Environment files — NEVER commit these
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Firebase service account — contains private key, NEVER commit
+docs/*firebase-adminsdk*.json
+*serviceAccountKey.json
+
+# API keys — NEVER commit
+docs/*.txt
+docs/*api-key*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Docker
+.docker/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Alembic — do NOT ignore versions/
+backend/alembic/versions/*.pyc

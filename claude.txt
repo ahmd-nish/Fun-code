@@ -1,0 +1,40 @@
+ What's Ready          
+                                                
+  Startitup/
+  ├── CLAUDE.md                          ← project context, loaded every session                                      
+  └── .claude/                            
+      ├── settings.json                  ← permissions + hooks                                                        
+      ├── skills/                                                                                                   
+      │   ├── frontend/SKILL.md          → /frontend                                                                
+      │   ├── backend/SKILL.md           → /backend                                                                   
+      │   ├── testing/SKILL.md           → /testing                                                                   
+      │   ├── uiux/SKILL.md              → /uiux                                                                      
+      │   ├── docs/SKILL.md              → /docs                                                                      
+      │   └── new-feature/SKILL.md       → /new-feature                                                               
+      └── agents/                                                                                                     
+          ├── planner.md                 ← architecture + task breakdown                                              
+          ├── ui-reviewer.md             ← design system, layout, states                                              
+          ├── ux-enhancer.md             ← flows, a11y, friction, micro-UX                                            
+          ├── docs-writer.md             ← docstrings, OpenAPI, README, ADRs                                          
+          ├── code-reviewer.md           ← quality, correctness, patterns                                             
+          ├── security-reviewer.md       ← auth, injection, IDOR, secrets                                             
+          └── db-analyst.md             ← schema, indexes, migrations                                               
+                                                                                                                      
+  ---                                                                                                               
+  How To Use It                                                                                                       
+                                                                                                                    
+  Start a new feature:                                                                                              
+  /new-feature user authentication with Google OAuth                                                                  
+  This orchestrates through all 8 phases automatically.
+                                                                                                                      
+  Invoke individual agents:                                                                                         
+  Use the planner to design the notifications feature                                                                 
+  Use the ui-reviewer to check the dashboard page                                                                   
+  Use the ux-enhancer to find friction in the signup flow                                                             
+  Use the docs-writer to document all the auth routes    
+  Use the security-reviewer to audit the JWT implementation                                                           
+                                                                                                                      
+  Skills auto-load when Claude detects you're working in that domain — no need to invoke manually unless you want to  
+  force it.                                                                                                           
+                                                                                                                    
+  The Stop hook reminds you of available tools after every session ends.    
